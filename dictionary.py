@@ -214,4 +214,12 @@ url_to_problem_name = {
     "https://atcoder.jp/contests/abc354/tasks/abc354_a": "A - Exponential Plant",
     "https://atcoder.jp/contests/abc335/tasks/abc335_a": "A - 202<s>3</s>",
     "https://atcoder.jp/contests/abc322/tasks/abc322_b": "B - Prefix and Suffix",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_a": "A - ノート (Notebook)",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_b": "B - 最小除外値 (Mex)",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_c": "C - スポーツ大会 (Sports Contest)",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_d": "D - 倍数ペア (Multiple Pairs)",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_a": "A - かるた (Karuta)",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_b": "B - けんけんぱ (KenKenPa)",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_c": "C - ジェットコースター (Roller Coaster)",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_d": "D - ペア (Pairs)",
 }

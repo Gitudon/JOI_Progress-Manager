@@ -82,18 +82,14 @@ C_list = [
     "https://atcoder.jp/contests/joi2021yo1a/tasks/joi2021_yo1a_c",
 ]
 C_kakomon = [
-    "https://atcoder.jp/contests/joi2025yo1a/tasks/joi2025_yo1a_a",
-    "https://atcoder.jp/contests/joi2025yo1a/tasks/joi2025_yo1a_b",
-    "https://atcoder.jp/contests/joi2025yo1a/tasks/joi2025_yo1a_c",
-    "https://atcoder.jp/contests/joi2025yo1a/tasks/joi2025_yo1a_d",
-    "https://atcoder.jp/contests/joi2025yo1b/tasks/joi2025_yo1b_a",
-    "https://atcoder.jp/contests/joi2025yo1b/tasks/joi2025_yo1b_b",
-    "https://atcoder.jp/contests/joi2025yo1b/tasks/joi2025_yo1b_c",
-    "https://atcoder.jp/contests/joi2025yo1b/tasks/joi2025_yo1b_d",
-    "https://atcoder.jp/contests/joi2025yo1c/tasks/joi2025_yo1c_a",
-    "https://atcoder.jp/contests/joi2025yo1c/tasks/joi2025_yo1c_b",
-    "https://atcoder.jp/contests/joi2025yo1c/tasks/joi2025_yo1c_c",
-    "https://atcoder.jp/contests/joi2025yo1c/tasks/joi2025_yo1c_d",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_a",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_b",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_c",
+    "https://atcoder.jp/contests/joi2027yo1a/tasks/joi2027_yo1a_d",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_a",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_b",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_c",
+    "https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_d",
 ]
 S1_while = [
     "https://atcoder.jp/contests/joi2019yo/tasks/joi2019_yo_a",
